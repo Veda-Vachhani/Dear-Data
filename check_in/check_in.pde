@@ -1,9 +1,7 @@
 void setup() {
-  
-  
+
 }
 
 void draw () {
-  
-  
+
 }

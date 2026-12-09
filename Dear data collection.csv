@@ -1,40 +1,101 @@
 "Dates,","Event,","What,","Who,","When,","Where,","How many people,","How happy did it make me,",Did I tell someone about it
-27/09/2026,Clubbing,Went out clubbing at EGG,Flatmates + building mates,10pm - 2am,Club - Egg,15,Somewhat - 5/10,Yes
-28/09/2026,Social,Uni freshers fair,Uni students + friends,10am - 4pm,University,6,Very - 7/10,Yes
-01/10/2026,SST meet and greet,Science and Tech students meet and greet event,Uni students + friends,6pm - 8pm,University,10,Very - 7/10,Yes
-02/10/2026,Chill,Playing cards at a flat,Flatmates + building mates,5pm - 6pm,Accom,5,Very - 7/10,No
-02/10/2026,Clubbing,Went out clubbing at Studio338,Flatmates + building mates,11pm - 3am,Club - Studio338,20,Somewhat - 5/10,Yes
-03/10/2026,Clubbing,Went out clubbing at EGG,Close friend,12am - 3am,Club - Egg,1,Somewhat - 5/10,No
-04/10/2026,Lunch,Grabbing lunch at Franco Manca,Close friends,3pm - 5pm,Restaurant,2,Extremely - 10/10,No
-05/10/2026,Shopping,Went shopping at Oxford ST,Friends,12pm - 3pm,Store,2,Somewhat - 5/10,No
-06/10/2026,Coffee,Got coffee at a café,Friends,12pm - 1pm,Café,5,Very - 7/10,No
-06/10/2026,Clubbing,Went out clubbing at Ministry,Close friend,12am - 4am,Club - Ministry,2,Not quite - 3/10,
-07/10/2026,Social,Rugby social,Flatmates + building mates,8pm - 11pm,Pubs,25,Somewhat - 5/10,No
-08/10/2026,Social,Accom social,Flatmates + Uni students,6pm - 8pm,Uni,50+,Very - 7/10,Yes
-09/10/2026,Chill,Met my bestfriend,Best friend,9pm - 12am,At his house,2,Extremely - 10/10,No
-13/10/2026,Walk,Went on a walk + got food,Flatmates,7pm - 10pm,Farringdon,3,Very - 7/10,No
-13/10/2026,Chill,Ate food at a friends flat,Flatmates + building mates,11pm,Accom,4,Very - 7/10,No
-14/10/2026,Dance,Went to Garba,Close friend,8pm - 12am,Hall,2,Very - 7/10,Yes
-15/10/2026,Chill,Hanging out in someones flat,Building mates,8pm - 10pm,Accom,15,Very - 7/10,No
-16/10/2026,Party,Party at a friends flat,Building mates,9pm - 12am,Accom,15,Very - 7/10,Yes
-17/10/2026,Coffee,Got coffee at a café,Friend,3pm,Café,2,Very - 7/10,No
-17/10/2026,Dance,Went to Garba,Close friend,8pm - 10pm,Hall,2,Very - 7/10,Yes
-18/10/2026,Chill,Surprise Bday party,Building mates,8pm - 10pm,Accom,15,Very - 7/10,Yes
-20/10/2026,Social,Medtech Social,Flatmates,4pm - 6pm,Uni,Many,Somewhat - 5/10,No
-20/10/2026,Social,Desi Social,Friend,7pm - 9pm ,Uni,Many,Somewhat - 5/10,No
-21/10/2026,Clubbing,Went out clubbing at Ministry,Building mates,11pm - 3am,Club - Ministry,10,Somewhat - 5/10,No
-22/10/2026,Walk,Went on a walk,Building mates,12am - 3am,Central London,6,Very - 7/10,Yes
-23/10/2026,Walk,Went on a walk + got food,Building mates,11pm - 2am,Central London,3,Very - 7/10,Yes
-24/10/2026,Shopping,Went shopping at Oxford ST,Close friend,2pm - 6pm ,Store,2,Very - 7/10,No
-24/10/2026,Dinner,Bday Dinner,Close friend,7pm - 10pm,Restaurant,7,Very - 7/10,Yes
-25/10/2026,Dance,Went to Garba,Close friend,4pm - 8pm,Hall,6,Very - 7/10,No
-25/10/2026,Chill,Karaoke,Building mates,10pm - 11pm,Accom,7,Very - 7/10,Yes
-26/10/2026,Chill,Watched a movie,Building mates,8pm - 10pm,Accom,5,Very - 7/10,No
-27/10/2026,Coffee,Met with an old friend,Friend,1pm - 5pm,Farringdon,2,Very - 7/10,No
-27/10/2026,Chill ,Tarot reading,Building mate,5pm,Accom,2,Very - 7/10,Yes
-29/10/2026,Clubbing,Halloween!!,Close friends,8pm - 3am,Club - Studio338,3,Somewhat - 5/10,Yes
-30/10/2026,Clubbing,Halloween!!,Building mates,10pm - 3am,Club - 93 Feet east,10,Very - 7/10,Yes
-31/10/2026,Party,Halloween party at accom!!,Building mates,10pm - 2am,Accom,20,Very - 7/10,Yes
-01/11/2026,Chill,Sitting with my friend,Friend,9pm - 10pm,My room,2,Very - 7/10,No
-02/11/2026,Walk,Went on a walk,Flatmate,8pm - 9pm,Farringdon,2,Very - 7/10,No
-03/11/2026,Chill,Sitting with my friend,Close friend,1pm - 2pm,Uni,4,Somewhat - 5/10,No
+27/09/2026,Clubbing,Went out Clubbing at EGG,Building mates,10pm - 2am,Club,9,5,Yes
+28/09/2026,Social,University freshers fair,Friends,10am - 4pm,University,6,7,Yes
+01/10/2026,Social,Science and Tech students meet and greet event,Friends,6pm - 8pm,University,10,7,Yes
+02/10/2026,Lounge,Playing cards at a flat,Building mates,5pm - 6pm,Accommodation,5,7,No
+02/10/2026,Clubbing,Went out Clubbing at Studio338,Building mates,11pm - 3am,Club,8,5,Yes
+03/10/2026,Clubbing,Went out Clubbing at EGG,Close friend,12am - 3am,Club,2,5,No
+04/10/2026,Lunch,Grabbing lunch at Franco Manca,Close friends,3pm - 5pm,Restaurant,2,9,No
+05/10/2026,Shopping,Went shopping at Oxford ST,Friends,12pm - 3pm,Store,2,5,No
+06/10/2026,Coffee,Got coffee at a café,Friends,12pm - 1pm,Café,5,7,No
+06/10/2026,Clubbing,Went out Clubbing at Ministry,Close friend,12am - 4am,Club,2,3,No
+07/10/2026,Social,Rugby social,Building mates,8pm - 11pm,Restaurant,4,5,No
+08/10/2026,Social,Accommodation social,Flatmates,6pm - 8pm,University,5,7,Yes
+09/10/2026,Lounge,Met my bestfriend,Best friend,9pm - 12am,Home,2,10,No
+13/10/2026,Walk,Went on a walk + got food,Flatmates,7pm - 10pm,Farringdon,3,7,No
+13/10/2026,Lounge,Ate food at a friends flat,Building mates,11pm,Accommodation,4,7,No
+14/10/2026,Dance,Went to Garba,Close friend,8pm - 12am,Home,2,7,Yes
+15/10/2026,Lounge,Hanging out in someones flat,Building mates,8pm - 10pm,Accommodation,15,7,No
+16/10/2026,Lounge,Party at a friends flat,Building mates,9pm - 12am,Accommodation,15,7,Yes
+17/10/2026,Coffee,Got coffee at a café,Friend,3pm,Café,2,7,No
+17/10/2026,Dance,Went to Garba,Close friend,8pm - 10pm,Home,2,7,Yes
+18/10/2026,Lounge,Surprise Bday party,Building mates,8pm - 10pm,Accommodation,15,7,Yes
+20/10/2026,Social,Medtech Social,Flatmates,4pm - 6pm,University,6,5,No
+20/10/2026,Social,Desi Social,Friend,7pm - 9pm ,University,2,5,No
+21/10/2026,Clubbing,Went out Clubbing at Ministry,Building mates,11pm - 3am,Club,10,5,No
+22/10/2026,Walk,Went on a walk,Building mates,12am - 3am,Central London,6,7,Yes
+23/10/2026,Walk,Went on a walk + got food,Building mates,11pm - 2am,Central London,3,7,Yes
+24/10/2026,Shopping,Went shopping at Oxford ST,Close friend,2pm - 6pm ,Store,2,7,No
+24/10/2026,Dinner,Bday Dinner,Close friend,7pm - 10pm,Restaurant,7,7,Yes
+25/10/2026,Dance,Went to Garba,Close friend,4pm - 8pm,Home,6,7,No
+25/10/2026,Lounge,Karaoke,Building mates,10pm - 11pm,Accommodation,7,7,Yes
+26/10/2026,Lounge,Watched a movie,Building mates,8pm - 10pm,Accommodation,5,7,No
+27/10/2026,Coffee,Met with an old friend,Friend,1pm - 5pm,Farringdon,2,7,No
+27/10/2026,Lounge ,Tarot reading,Building mate,5pm,Accommodation,2,7,Yes
+29/10/2026,Clubbing,Halloween!!,Close friends,8pm - 3am,Club,3,5,Yes
+30/10/2026,Clubbing,Halloween!!,Building mates,10pm - 3am,Club,10,7,Yes
+31/10/2026,Lounge,Halloween party at accom!!,Building mates,10pm - 2am,Accommodation,20,7,Yes
+01/11/2026,Lounge,Sitting with my friend,Friend,9pm - 10pm,Accommodation,2,7,No
+02/11/2026,Walk,Went on a walk,Flatmate,8pm - 9pm,Farringdon,2,7,No
+03/11/2026,Lounge,Sitting with my friend,Close friend,1pm - 2pm,University,4,5,No
+03/11/2026,Shopping,Out shopping at oxford street with my friend,Building mate,6pm - 8pm,Central London,2,7,No
+04/11/2026,Lounge,Hanging out in someones flat,Building mates,4pm - 9pm,Accommodation,5,7,No
+05/11/2026,Lounge,Met my bestfriend,Best friend,2pm - 6pm ,Accommodation,2,10,No
+05/11/2026,Walk,Went on a walk + got food,Flatmates,7pm - 10pm,Farringdon,3,7,No
+05/11/2026,Lounge,Ate food at a friends flat,Flatmates,11pm,Accommodation,6,7,No
+06/11/2026,Lounge,Had a long trip with friend,Close friend,10am - 1pm,Central London,2,7,Yes
+06/11/2026,Lunch,Long catch up lunch with friend,Close friend,2pm - 5pm,Restaurant,2,7,Yes
+06/11/2026,Revision,Sat in a friends flat and revised,Building mates,6pm - 10pm,Accommodation,4,5,No
+07/11/2026,Birthday,Celebrated a friends birthday,Close friends,6pm - 10pm,Accommodation,7,7,Yes
+08/11/2026,Lounge,Went to grab dessert with friends,Building mates,8pm - 11pm ,Restaurant,5,7,No
+09/11/2026,Walk,Went on a walk,Close friend,6pm - 8pm,Central London,2,7,No
+11/11/2026,Lounge,Ran errands with building mates all day,Building mates,1pm - 6pm,Farringdon,4,7,No
+12/11/2026,Shopping,Went shopping with mant friends ,Building mates,3pm - 6pm ,Central London,3,7,No
+13/11/2026,Lounge,Went to grab dessert with friends,Building mates,6pm - 8pm,Restaurant,5,7,No
+15/11/2026,Lounge,Went on a walk to see the christmas lights,Building mates,9pm - 12am,Central London,8,7,Yes
+16/11/2026,Revision,Sat in a friends flat and revised,Building mates,6pm - 10pm,Accommodation,4,5,No
+17/11/2026,Clubbing,Went out Clubbing at Ministry,Building mates,10pm - 2am,Club,10,5,Yes
+18/11/2026,Lunch,Got lunch with an old friend,Close friend,1pm - 3pm,Accommodation,2,7,Yes
+18/11/2026,Lounge ,Went to Beabadoobee concert with my friend!,Close friend,6pm - 11pm,Central London,2,9,Yes
+19/11/2026,Social,Attended a thanksgiving social event with friends,Building mates,7pm - 10pm,Farringdon,5,7,Yes
+19/11/2026,Lounge,Hanging out in someones flat,Building mates,10pm - 2am,Accommodation,5,7,No
+21/11/2026,Revision,Revised at Costa with a friend,Close friend,3pm - 7pm,Café,2,5,No
+21/11/2026,Walk,Went on a walk,Close friend,8pm - 10pm,Farringdon,2,7,No
+22/11/2026,Revision,Revised at Costa with a friend,Close friend,3pm - 8pm,Café,2,5,No
+22/11/2026,Walk,Went on a walk,Close friend,9pm - 10pm,Farringdon,2,7,No
+23/11/2026,Lounge,Sitting with my friend,Close friend,3pm - 5pm,University,2,7,No
+23/11/2026,Coffee,Got coffee at a café,Flatmates,5pm - 6pm,Farringdon,5,7,No
+23/11/2026,Lounge,Hanging out in someones flat,Building mates,8pm - 11pm,Accommodation,7,7,No
+24/11/2026,Shopping,Went shopping at Oxford ST,Flatmates,5pm - 7pm,Central London,4,5,No
+24/11/2026,Clubbing,Went out Clubbing at Ministry,Building mates,11pm - 4am,Club,15,7,Yes
+25/11/2026,Lounge,Hanging out in someones flat,Building mates,5am - 9am,Accommodation,7,5,Yes
+25/11/2026,Lounge,Ate breakfast at a friends flat,Building mates,9am - 10am,Accommodation,3,5,No
+25/11/2026,Revision,Sat in a friends flat and revised,Building mates,5pm - 7pm,Accommodation,5,7,No
+25/11/2026,Lounge,Got bubble tea with friends to cheer me up,Building mates,8pm - 9pm,Farringdon,3,7,Yes
+25/11/2026,Social,Went to a bar for a rugby social,Building mates,11pm - 1am ,Farringdon,6,7,No
+26/11/2026,Lounge,Watched a movie in accom common room ,Building mates,4am - 8am,Accommodation,4,7,Yes
+26/11/2026,Birthday,Surprise Bday party,Building mates,8pm - 12am,Accommodation,8,7,No
+27/11/2026,Lounge,Watched a movie in Accommodation common room ,Close friend,1am - 7am,Accommodation,2,7,Yes
+28/11/2026,Social,Girls Friendsgiving at a friends flat!!,Building mates,7pm - 12am,Accommodation,20,7,Yes
+29/11/2026,Social,Attended a friend's american rugby game,Building mates,10am - 4pm,Central London,4,7,Yes
+29/11/2026,Lounge,Went to a pub after the game to celebrate,Building mates,6pm - 10pm,Farringdon,6,7,No
+29/11/2026,Lounge,Hanging out in someones flat,Building mates,1am - 3am,Accommodation,4,7,No
+30/11/2026,Coffee,Got coffee at a café,Flatmates,5pm - 6pm,Farringdon,4,7,No
+01/12/2026,Revision,Revised at University library with a friend,Close friend,3pm - 9pm,University,2,5,No
+02/12/2026,Lounge,Hanging out in someones flat,Building mates,8pm - 11pm,Accommodation,7,7,No
+02/12/2026,Shopping,Went shopping at Oxford ST,Flatmates,5pm - 7pm,Central London,4,5,No
+02/12/2026,Clubbing,Went out Clubbing at Ministry,Building mates,11pm - 4am,Club,15,7,Yes
+03/12/2026,Lounge,Ran errands with building mates all day,Building mates,2pm - 6pm,Farringdon,4,7,No
+03/12/2026,Lounge,Hanging out in someones flat,Building mates,1pm - 6pm,Accommodation,7,5,Yes
+03/12/2026,Dinner,Got dinner with a close friend at Wagamamas,Close friend,9pm - 11pm,Farringdon,2,7,No
+04/12/2026,Dinner,Got dinner with my close friends before going clubbing,Close friends,7pm - 9pm ,Farringdon,3,7,No
+04/12/2026,Clubbing,Went out Clubbing at Studio338,Close friends,11pm - 5am,Central London,8,9,Yes
+05/12/2026,Walk,Went on a long walk with friend before she went home,Close friend,6pm - 8pm,Farringdon,2,7,No
+05/12/2026,Dinner,Got dinner with a close friend before she went home,Close friend,8pm - 9pm ,Farringdon,2,7,No
+06/12/2026,Lounge,Ran errands with flatmate,Flatmate,4pm - 7pm,Farringdon,4,5,No
+06/12/2026,Dinner,Got dinner with a close friend before she went home,Close friend,8pm - 9pm ,Farringdon,2,7,No
+06/12/2026,Lounge,Hung out with my building mates in their flat and played games,Building mates,10pm - 2am,Accommodation,5,9,No
+07/12/2026,Revision,Revised at university with my friend for our tests,Close friend,4pm - 7pm,University,2,5,No
+07/12/2026,Lounge,"Sat in a friends flat, ate food and talked",Building mates,8pm - 9pm,Accommodation,4,7,No
+08/12/2026,Revision,Revised with lecture friends in the library,Friends,9am - 12pm,University,6,5,No
+08/12/2026,Lounge,Caught up with a close friend after long time,Close friend,4pm - 6pm,Accommodation,2,7,No
