@@ -1,14 +1,14 @@
 Sticker[] stickers;        
 int selected = -1;         
-float zoom;                // shrinks the page to fit small screens
-PFont titleFont, noteFont; // change the font names in setup() if you like
+float zoom;
+PFont titleFont, noteFont;
 
-// where the grid of stickers sits (in page coordinates)
+// where the grid of stickers sits
 int gridX = 555, gridY = 150;
-int pitch = 58;            // distance from one sticker to the next
+int pitch = 58;
 int stickerSize = 50;
 
-// All the data
+// all the data
 String[] eventNames = { "Birthday", "Clubbing", "Coffee", "Dance", "Dinner", "Lounge",
                         "Lunch", "Revision", "Shopping", "Social", "Walk" };
 
@@ -27,7 +27,6 @@ int[] happyLevels = { 1, 3, 5, 7, 9, 10 };
 String[] happyWords = { "", "Unhappy", "", "A little happy", "", "Somewhat happy", "",
                         "Very happy", "", "Extremely happy", "Super duper happy" };
 
-// ---------------------------------------------------------------- setup
 void settings() {
   zoom = constrain((displayHeight - 120) / 1000.0, 0.5, 1.0);   // page is 1200 x 1000
   size(int(1200 * zoom), int(1000 * zoom));
@@ -37,7 +36,7 @@ void setup() {
   noLoop();
   strokeJoin(ROUND);
   titleFont = createFont("Georgia", 48);
-  noteFont = createFont("Comic Sans MS", 15);
+  noteFont = createFont("Candara", 15);
 
   // read the CSV and make one Sticker for each row
   Table table = loadTable("hangouts.csv", "header");
@@ -52,7 +51,7 @@ void setup() {
 void draw() {
   scale(zoom);
   drawPage(); // to draw the background paper
-  drawKey(); // 
+  drawKey();
   drawGrid();
   drawInfoBox();
 }
